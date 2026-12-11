@@ -1,0 +1,17 @@
+[project]
+name = "manga-downloader"
+version = "0.1.0"
+description = "A local web app that downloads manga from mangafire.to as image folders or CBZ files, with a resumable download queue."
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.1.3",
+    "scrapling[fetchers]>=0.5.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
